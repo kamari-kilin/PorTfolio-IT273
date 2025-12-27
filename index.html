@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="miromain.css" />
+    <link rel="stylesheet" href="miro.css" />
+</head>
+<body>
+    <video class="back-video" autoplay muted loop>
+      <source src="image/vid.mp4" type="video/mp4">
+      <source src="image/vid.mp4" type="video/webm">
+
+
+        </video>
+     <nav id="desktop-nav">
+      <div class="logo">Jackylyn</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+     <nav id="hamburger-nav">
+      <div class="logo">Kamari</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+         <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+     <section id="profile">
+      <div class="section__pic-container">
+        <img src="image/1.png" alt="profile" />
+      </div>
+          <div class="section__text">
+        <p class="section__text__p1">Hi! I’m</p>
+        <h1 class="title">Jackylyn Miro</h1>
+        <p class="section__text__p2">"You have to show up as HER, to become HER."</p>
+        <div class="btn-container">
+             <button
+            class="btn btn-color-2"
+            onclick="location.href='./#about'">
+            About Me
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+           </div>
+        <div id="socials-container">
+          <img
+            src="image/facebook.png"
+            alt="My Facebook profile"
+            class="icon"
+            onclick="location.href='https://www.facebook.com/jackylyn.caraca'"/>
+            <img
+            src="image/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/kamari-kilin'"
+          />
+        </div>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="image/2.png"
+            alt="Profile picture"
+            class="about-pic"
+            />
+              </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="image/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>Experience</h3>
+              <p>leadership experience <br />Since Elementary</p>
+            </div>
+             <div class="details-container">
+              <img
+                src="image/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Education</h3>
+              <p>B.S. of Information Technology<br /></p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              I am a student at Eastern Visayas State University and a multifaceted artist with a deep passion for photography, videography, editing, and graphic design. As part of my journey at EVSU, I strive to use my artistic talents as a medium to inspire creativity and bring joy to others.
+          </div>
+        </div>
+      </div>
+               <img
+        src="image/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#skills'"
+      />
+    </section>
+    <section id="skills">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience and skills</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Experienced</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="image/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Leader for each zone within our community</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="image/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Budget and finance</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="image/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Photographer</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              </div>
+          </div>
+        
+            <div class="details-container">
+              <h2 class="experience-sub-title">Skills</h2>
+              <div class="article-container">
+                <article>
+                  <div>
+                    <h3>Financing</h3>
+                    <div class="skill-bar-container">
+                      <div class="skill-bar" style="width: 85%"></div> 
+                      <span class="skill-percentage">85%</span>
+                    </div>
+                  </div>
+                </article>
+                  <div>
+                    <h3>Programming</h3>
+                    <div class="skill-bar-container">
+                      <div class="skill-bar" style="width: 77%"></div> 
+                      <span class="skill-percentage">77%</span>
+                    </div>
+                  </div>
+                </article>
+                <article>
+                  <div>
+                    <h3>Cooking</h3>
+                    <div class="skill-bar-container">
+                      <div class="skill-bar" style="width: 70%"></div>
+                      <span class="skill-percentage">70%</span>
+                    </div>
+                  </div>
+                </article>
+                  <div>
+                    <h3>Photograpy</h3>
+                    <div class="skill-bar-container">
+                      <div class="skill-bar" style="width: 40%"></div> 
+                      <span class="skill-percentage">40%</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+    </section>
+            <div class="article-container">
+              <article>
+                <img
+                  src="image/4.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Hobbies</h3>
+                  <p>>Cooking</p>
+                  <p>>Hiking</p>
+                  <p>>Making money</p>
+                  <p>>Coding</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="image/5.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Soft Skills</h3>
+                  <p>Positive Thinking</p>
+                    <p>Team-Oriented & Friendly</p>
+                      <p>Responsible</p>
+                        <p>Patient</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="image/3.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Technical Interest</h3>
+                  <p>Tech-Curiosity</p>
+                  <p>Networking</p>
+                </div>
+              </article>
+              </div>
+          </div>
+   <section id="projects" class="section" aria-labelledby="projects-title">
+  <p class="section__text__p1">Things I’ve Built</p>
+  <h1 class="title" id="projects-title">Projects</h1>
+
+  <div class="projects-grid">
+    <article class="project-card">
+      <div class="project-banner">
+        <img src="image/6.jpg" alt="Personal Portfolio Banner">
+        <span class="project-featured">Featured</span>
+      </div>
+
+      <div class="project-body">
+        <h3 class="project-title">Personal Portfolio Website</h3>
+        <p class="project-description">
+        I created my first personal portfolio using Wix as a first-year student. My portfolio highlights my interests in hiking, fitness, and Taekwondo, and reflects my journey of passion, discipline, and meaningful connections with friends. It also features my experiences in nature, gym training, and watching sunsets after long hikes.
+        </p>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+
+
+            <!-- CONTACT SECTION -->
+            <section id="contact" class="section section-contact" aria-labelledby="contact-title">
+                <div class="container section-inner">
+                    <header class="section-header reveal-up">
+                        <p class="section-kicker"><i class="fa-regular fa-envelope"></i> Let’s talk</p>
+                        <h2 id="contact-title" class="section-title">Contact</h2>
+                    </header>
+
+                    <div class="contact-grid">
+                        <!-- Contact Info Panel -->
+                        <aside class="contact-panel reveal-up">
+                            <h3 class="contact-panel-title">Stay in touch</h3>
+                            <p class="contact-panel-text">
+                                Got a project, an idea, or just want to explore and learn together? I’d love to hear from you!
+                            </p>
+
+                            <div class="contact-item">
+                                <div class="contact-icon-circle">
+                                    <i class="fa-solid fa-at"></i>
+                                </div>
+                                <div class="contact-item-content">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:krysteljoy.campos@evsu.edu.ph" class="contact-value">jackylyn.Miro@evsu.edu.ph</a>
+                                </div>
+                            </div>
+
+                          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+           </div>
+        <div id="socials-container">
+          <img
+            src="image/facebook.png"
+            alt="My Facebook profile"
+            class="icon"
+            onclick="location.href='https://www.facebook.com/jackylyn.caraca'"/>
+            <img
+            src="image/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/kamari-kilin'"
+          />
+
+                        <!-- Contact Form -->
+                        <section class="contact-form-card reveal-up" aria-label="Contact form">
+                            <form class="contact-form" id="contact-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-field">
+                                        <label for="name">Name</label>
+                                        <div class="form-input-wrapper">
+                                            <i class="fa-regular fa-user form-input-icon"></i>
+                                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                                        </div>
+                                        <p class="form-error" data-error-for="name"></p>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-field">
+                                        <label for="email">Email</label>
+                                        <div class="form-input-wrapper">
+                                            <i class="fa-regular fa-envelope form-input-icon"></i>
+                                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                                        </div>
+                                        <p class="form-error" data-error-for="email"></p>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-field">
+                                        <label for="message">Message</label>
+                                        <div class="form-input-wrapper form-input-wrapper-textarea">
+                                            <i class="fa-regular fa-message form-input-icon"></i>
+                                            <textarea id="message" name="message" rows="4" placeholder="Write your message here" required></textarea>
+                                        </div>
+                                        <p class="form-error" data-error-for="message"></p>
+                                    </div>
+                                </div>
+
+                                <div class="form-row form-row-inline">
+                                    <button type="submit" class="btn primary-btn">
+                                        <i class="fa-solid fa-paper-plane"></i>
+                                        Send Message
+                                    </button>
+                                    <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+                                </div>
+                            </form>
+                        </section>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <p class="footer-text">
+                    <span>&copy; <span id="footer-year"></span> Jackylyn C. Miro</span>
+                    <span class="footer-divider" aria-hidden="true">•</span>
+                    <span>Built with patient and consistency.</span>
+                </p>
+            </div>
+        </footer>
+        
+        <!-- Fullscreen image viewer for project thumbnails -->
+        <div class="image-lightbox" id="image-lightbox" aria-hidden="true">
+            <div class="image-lightbox-backdrop" data-lightbox-close></div>
+            <div class="image-lightbox-content" role="dialog" aria-modal="true" aria-label="Project image preview">
+                <button class="image-lightbox-close" type="button" aria-label="Close image preview" data-lightbox-close>
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <img src="" alt="" class="image-lightbox-img" id="image-lightbox-img">
+            </div>
+        </div>
+    </div>
+                
+</body>
+</html>
